@@ -1,0 +1,1 @@
+﻿{"schemaVersion":1,"id":"aggressivemobs","version":"1.0.0","name":"Aggressive Mobs","entrypoints":{"main":["com.example.aggressivemobs.AggressiveMobsMod"]},"depends":{"fabricloader":">=0.16.9","minecraft":"~1.21.4","java":">=21","fabric-api":"*"}}
